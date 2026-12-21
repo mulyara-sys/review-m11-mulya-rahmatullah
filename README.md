@@ -26,6 +26,14 @@ Menggunakan berita teratas tahun 2019
 
 
 ## Uji coba colab
+ada beberapa tahap yang dijalankan. 
+step 0 - mengumpulkan data (berhasil). 
+<img width="1363" height="634" alt="image" src="https://github.com/user-attachments/assets/1408d7c1-10d2-46c9-bc5a-d87a56a810a0" />
+
+step 1 - saat membuat dataset gagal, karena file yang dibaca tidak ditemukan. 
+<img width="1257" height="471" alt="image" src="https://github.com/user-attachments/assets/1c1e3e45-3f06-4fc4-b849-b002d0b97413" />
+
+
 
 ## Sumber 
 https://doi.org/10.1109/ISRITI48646.2019.9034620
