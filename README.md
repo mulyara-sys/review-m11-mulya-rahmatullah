@@ -1,6 +1,24 @@
 # review-m11-mulya-rahmatullah
-mengenai npl (natural languange program)
 
-**Title:** *AI-Based Car Identification Using Image Processing*
+## Permasalahan 
+Mendeteksi kalimat kasar yang ditemukan pada komentar berita daring berbahasa Indonesia
 
-**Abstract:** This project develops an artificial intelligence system that identifies cars from digital images. It processes an image to locate the vehicle, then uses a trained deep-learning model to classify features such as make, model, body type, and color. The system can support applications such as vehicle search, traffic monitoring, and parking management. Its performance can be evaluated using a labeled image dataset and measures such as accuracy and precision.
+## Metode
+Naive Bayes, SVM (Support Vector Machine), KNN (K-Nearest Neighbors)
+
+## Alur Proses
+Pengumpulan data --> pra-pemrosesan --> SVM --> evaluasi 
+
+## Kelebihan
+Akurasi 90,19% dengan menggunakan SVM serta melakukan seleksi fitur berdasarkan nilai mutual information antar kata.
+
+## Keterbatasan
+Menggunakan berita teratas tahun 2019
+
+## Insight
+
+
+## Uji coba colab
+
+## Sumber 
+https://doi.org/10.1109/ISRITI48646.2019.9034620
