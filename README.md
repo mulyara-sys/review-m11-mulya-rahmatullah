@@ -8,6 +8,13 @@ Naive Bayes, SVM (Support Vector Machine), KNN (K-Nearest Neighbors)
 
 ## Alur Proses
 Pengumpulan data --> pra-pemrosesan --> SVM --> evaluasi 
+Proses pelabelan dilakukan oleh 10 orang dan 3 anotator. Setiap komentar diberi label:
+
+1 'tidak kasar' (not abusive): menyatakan komentar seperti "Pengetahuan tidak dapat menggantikan persahabatan. Aku (Patrick) lebih suka jadi idiot daripada kehilanganmu (Spongebob)"
+
+2 'kasar tetapi tidak menyerang/menyinggung' (abusive but not offensive): menyatakan komentar seperti "Kencing onta asli apa onta bonbin bray yg bagus ?"
+
+3 'kasar dan menyerang/menyinggung' (abusive and offensive): menyatakan komentar seperti "GOBLOK,ngapain beli indosat ? g ada untungnya, jaringan aja super lemot,di papua aja g ada jaringannya, mentok2 cuma 2G, harusnya pikir pakai otak bagaimana beli seluruh saham telkomsel dari singtel ???"
 
 ## Kelebihan
 Akurasi 90,19% dengan menggunakan SVM serta melakukan seleksi fitur berdasarkan nilai mutual information antar kata.
